@@ -1,13 +1,143 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #f5f5f5;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.weather-app {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 2rem 2.5rem;
+  border-radius: 1.5rem;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+.app-subtitle {
+  margin-top: 0.3rem;
+  text-align: center;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.weather-form {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.city-input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.search-button {
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  border: none;
+  background: #ffd66b;
+  color: #222;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.search-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.status-text,
+.error-text {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.error-text {
+  color: #ffb3b3;
+}
+
+.weather-card {
+  margin-top: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 1.2rem;
+  padding: 1.2rem 1.3rem;
+}
+
+.weather-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.city-name {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.condition-text {
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+  opacity: 0.9;
+}
+
+.weather-icon {
+  width: 70px;
+  height: 70px;
+}
+
+.weather-details {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.temp-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.temp-main {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.temp-feels {
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.extra-info p {
+  margin: 0.2rem 0;
+  font-size: 0.85rem;
+}
+
+.app-footer {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  text-align: center;
+  opacity: 0.8;
 }
